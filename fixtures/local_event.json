@@ -1,0 +1,26 @@
+{
+  "resource": "/",
+  "path": "/",
+  "httpMethod": "POST",
+  "headers": {
+    "Authorization": "Bearer testtoken123",
+    "x-forwarded-for": "203.0.113.42"
+  },
+  "multiValueHeaders": {},
+  "queryStringParameters": null,
+  "multiValueQueryStringParameters": null,
+  "pathParameters": null,
+  "stageVariables": null,
+  "requestContext": {
+    "accountId": "000000000000",
+    "resourceId": "test",
+    "stage": "test",
+    "requestId": "test-invoke",
+    "identity": {},
+    "resourcePath": "/",
+    "httpMethod": "POST",
+    "apiId": "test"
+  },
+  "body": "{\"hello\":\"world\"}",
+  "isBase64Encoded": false
+}
